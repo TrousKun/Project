@@ -107,3 +107,27 @@ with st.form("user_input_form"):
         st.write(f"จำนวนโปรแกรม: {program_count}, ความละเอียดจอ: {screen_res}, ชนิดเครื่อง: {device_type}, ต้องการอัปเกรด: {upgrade}, อายุการใช้งาน: {lifetime}, ความจุ: {storage}, เครื่องเงียบ/แรง: {cooling}, อุปกรณ์: {accessories}")
         st.table(spec_table)
 
+# เพิ่มลิงก์ไปยังโปรเจกต์อื่น
+    st.markdown("""
+    <div style="text-align:center; margin-top:20px;">
+        <a href="https://profile-pawarit.streamlit.app/" target="_blank">
+            <button style="
+                background-color:#1B263B;
+                color:white;
+                border:none;
+                border-radius:10px;
+                padding:12px 28px;
+                font-size:18px;
+                cursor:pointer;
+                transition:0.3s;
+            ">💻 ไปยัง Profile</button>
+        </a>
+    </div>
+
+    <style>
+    button:hover {
+        background-color:#3E5C76 !important;
+        transform: scale(1.05);
+    }
+    </style>
+    """, unsafe_allow_html=True)
