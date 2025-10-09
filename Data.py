@@ -1,8 +1,8 @@
 import streamlit as st
 import pandas as pd
 
-st.set_page_config(page_title="Predict PC Specs + Estimated Price", layout="wide")
-st.title("Predict PC Specs + Estimated Price")
+st.set_page_config(page_title="Predict PC Specs + Estimated Price By Pawarit Sahasomchok", layout="wide")
+st.title("Predict PC Specs + Estimated Price By Pawarit Sahasomchok")
 
 # --- โหลดข้อมูล Excel ---
 @st.cache_data
@@ -106,3 +106,4 @@ with st.form("user_input_form"):
         st.subheader("Device + Spec ที่แนะนำ (เปรียบเทียบได้)")
         st.write(f"จำนวนโปรแกรม: {program_count}, ความละเอียดจอ: {screen_res}, ชนิดเครื่อง: {device_type}, ต้องการอัปเกรด: {upgrade}, อายุการใช้งาน: {lifetime}, ความจุ: {storage}, เครื่องเงียบ/แรง: {cooling}, อุปกรณ์: {accessories}")
         st.table(spec_table)
+
