@@ -106,9 +106,31 @@ with st.form("user_input_form"):
         st.subheader("Device + Spec ที่แนะนำ (เปรียบเทียบได้)")
         st.write(f"จำนวนโปรแกรม: {program_count}, ความละเอียดจอ: {screen_res}, ชนิดเครื่อง: {device_type}, ต้องการอัปเกรด: {upgrade}, อายุการใช้งาน: {lifetime}, ความจุ: {storage}, เครื่องเงียบ/แรง: {cooling}, อุปกรณ์: {accessories}")
         st.table(spec_table)
-st.markdown("<div class='project-container'>", unsafe_allow_html=True)
 st.markdown("""
-<a href="https://docs.google.com/spreadsheets/d/10uTUdsi9WPKdrW1o0P0MlQiiFpXzDRxbtVPaVENqLEI/edit?gid=0#gid=0" target="_blank" class="project-card">🖼️ ไปยัง DATA </a>
-<a href="https://profile-pawarit.streamlit.app/" target="_blank" class="project-card"> 💻 ไปยัง Profile </a>
+    <style>
+        .project-container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 20px;
+        }
+        .project-card {
+            background-color: #4CAF50;
+            color: white;
+            padding: 15px 25px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-size: 16px;
+            transition: background-color 0.3s, transform 0.3s;
+        }
+        .project-card:hover {
+            background-color: #45a049;
+            transform: scale(1.05);
+        }
+    </style>
+    <div class="project-container">
+        <a href="https://docs.google.com/spreadsheets/d/10uTUdsi9WPKdrW1o0P0MlQiiFpXzDRxbtVPaVENqLEI/edit?gid=0#gid=0" target="_blank" class="project-card">🖼️ ไปยัง DATA</a>
+        <a href="https://profile-pawarit.streamlit.app/" target="_blank" class="project-card">💻 ไปยัง Profile</a>
+    </div>
 """, unsafe_allow_html=True)
-st.markdown("</div>", unsafe_allow_html=True)
+
