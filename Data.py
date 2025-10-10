@@ -123,18 +123,6 @@ with st.form("user_input_form"):
             ">💻 ไปยัง Profile</button>
         </a>
     </div>
-    <div style="text-align:center; margin-top:20px;">
-        <a href="https://docs.google.com/spreadsheets/d/10uTUdsi9WPKdrW1o0P0MlQiiFpXzDRxbtVPaVENqLEI/edit?usp=sharing" target="_blank">
-            <button style="
-                background-color:#1B263B;
-                color:white;
-                border:none;
-                border-radius:10px;
-                padding:12px 28px;
-                font-size:18px;
-                cursor:pointer;
-                transition:0.3s;
-            ">💻 ไปยัง DATA</button>
     <style>
     button:hover {
         background-color:#3E5C76 !important;
