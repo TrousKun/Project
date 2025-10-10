@@ -115,7 +115,7 @@ st.markdown("""
             margin-top: 20px;
         }
         .project-card {
-            background-color: #4CAF50;
+            background-color: #F0FFFF;
             color: white;
             padding: 15px 25px;
             border-radius: 8px;
@@ -124,7 +124,7 @@ st.markdown("""
             transition: background-color 0.3s, transform 0.3s;
         }
         .project-card:hover {
-            background-color: #45a049;
+            background-color: #F0FFFF;
             transform: scale(1.05);
         }
     </style>
@@ -133,4 +133,5 @@ st.markdown("""
         <a href="https://profile-pawarit.streamlit.app/" target="_blank" class="project-card">💻 ไปยัง Profile</a>
     </div>
 """, unsafe_allow_html=True)
+
 
